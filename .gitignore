@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# data: licensed and large
+data/*
+!data/music_catalog.csv
+!data/README.md
+
+# generated when you run the project
+models/
+reports/logs/
+reports/feedback_log.csv

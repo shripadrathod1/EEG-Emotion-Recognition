@@ -1,0 +1,98 @@
+track,artist,genre,tempo_bpm,energy,valence
+Billie Jean,Michael Jackson,Pop,117,0.84,0.73
+Happy,Pharrell Williams,Pop,160,0.82,0.96
+Blinding Lights,The Weeknd,Synth-pop,171,0.73,0.63
+Shape of You,Ed Sheeran,Pop,96,0.65,0.70
+Rolling in the Deep,Adele,Soul,105,0.73,0.43
+Someone Like You,Adele,Soul,68,0.22,0.19
+Lose Yourself,Eminem,Hip-hop,171,0.90,0.38
+God's Plan,Drake,Hip-hop,77,0.47,0.41
+Hotline Bling,Drake,R&B,135,0.55,0.62
+Uptown Funk,Mark Ronson ft. Bruno Mars,Funk,115,0.86,0.93
+Bad Guy,Billie Eilish,Alt-pop,135,0.46,0.42
+Happier,Marshmello ft. Bastille,Dance,100,0.74,0.76
+Levitating,Dua Lipa,Pop,103,0.76,0.82
+Don't Start Now,Dua Lipa,Nu-disco,124,0.78,0.69
+Watermelon Sugar,Harry Styles,Pop,95,0.72,0.86
+As It Was,Harry Styles,Indie-pop,174,0.73,0.65
+Stay With Me,Sam Smith,Soul,84,0.34,0.26
+Too Good at Goodbyes,Sam Smith,Soul,96,0.45,0.28
+Shallow,Lady Gaga & Bradley Cooper,Pop-rock,96,0.52,0.42
+Bad Romance,Lady Gaga,Electropop,119,0.82,0.52
+Poker Face,Lady Gaga,Electropop,120,0.76,0.56
+Thinking Out Loud,Ed Sheeran,Pop,79,0.36,0.68
+Perfect,Ed Sheeran,Pop,95,0.44,0.72
+Photograph,Ed Sheeran,Pop,108,0.44,0.60
+Demons,Imagine Dragons,Alt-rock,89,0.44,0.28
+Radioactive,Imagine Dragons,Alt-rock,136,0.74,0.37
+Thunder,Imagine Dragons,Electropop,160,0.70,0.60
+Believer,Imagine Dragons,Alt-rock,125,0.76,0.50
+Let Her Go,Passenger,Folk,77,0.27,0.22
+All of Me,John Legend,R&B,63,0.28,0.44
+Ordinary People,John Legend,R&B,66,0.22,0.36
+Save Your Tears,The Weeknd,Synth-pop,118,0.68,0.57
+Starboy,The Weeknd ft. Daft Punk,R&B,186,0.68,0.47
+Can't Feel My Face,The Weeknd,Electropop,107,0.78,0.67
+Bohemian Rhapsody,Queen,Rock,72,0.44,0.32
+Don't Stop Me Now,Queen,Rock,156,0.91,0.95
+We Will Rock You,Queen,Rock,82,0.70,0.62
+Under Pressure,Queen & David Bowie,Rock,110,0.68,0.38
+Hotel California,Eagles,Rock,75,0.55,0.34
+Yesterday,The Beatles,Pop,96,0.17,0.25
+Let It Be,The Beatles,Rock,76,0.35,0.52
+Hey Jude,The Beatles,Rock,145,0.52,0.74
+Come Together,The Beatles,Rock,82,0.56,0.40
+Stairway to Heaven,Led Zeppelin,Rock,82,0.35,0.30
+Comfortably Numb,Pink Floyd,Prog-rock,63,0.28,0.18
+Wish You Were Here,Pink Floyd,Prog-rock,66,0.26,0.22
+Smells Like Teen Spirit,Nirvana,Grunge,117,0.90,0.35
+Creep,Radiohead,Alt-rock,92,0.44,0.14
+High and Dry,Radiohead,Alt-rock,86,0.30,0.20
+Everlong,Foo Fighters,Alt-rock,158,0.86,0.44
+Best of You,Foo Fighters,Alt-rock,100,0.78,0.52
+Mr. Brightside,The Killers,Indie-rock,148,0.86,0.68
+Somebody That I Used to Know,Gotye ft. Kimbra,Indie-pop,129,0.63,0.26
+Pumped Up Kicks,Foster the People,Indie-pop,128,0.72,0.74
+Take Me Out,Franz Ferdinand,Indie-rock,104,0.82,0.68
+Seven Nation Army,The White Stripes,Rock,124,0.52,0.42
+Ride,Twenty One Pilots,Alt-hip-hop,159,0.74,0.62
+Stressed Out,Twenty One Pilots,Alt-hip-hop,170,0.70,0.44
+Heathens,Twenty One Pilots,Alt-pop,90,0.65,0.30
+Riptide,Vance Joy,Indie-pop,100,0.46,0.74
+Little Lion Man,Mumford & Sons,Folk-rock,184,0.84,0.44
+The Cave,Mumford & Sons,Folk-rock,212,0.87,0.68
+I Will Wait,Mumford & Sons,Folk-rock,184,0.80,0.74
+Skinny Love,Bon Iver,Indie-folk,96,0.22,0.16
+Holocene,Bon Iver,Indie-folk,80,0.19,0.24
+Stubborn Love,The Lumineers,Indie-folk,88,0.33,0.52
+Ho Hey,The Lumineers,Indie-folk,101,0.56,0.76
+Ophelia,The Lumineers,Indie-folk,138,0.60,0.74
+Dog Days Are Over,Florence + The Machine,Indie-rock,180,0.82,0.80
+Shake It Out,Florence + The Machine,Indie-rock,130,0.78,0.62
+Breathe (2 AM),Anna Nalick,Pop,90,0.24,0.28
+Fix You,Coldplay,Alt-rock,139,0.26,0.30
+The Scientist,Coldplay,Alt-rock,75,0.19,0.24
+Yellow,Coldplay,Alt-rock,89,0.42,0.72
+Clocks,Coldplay,Alt-rock,131,0.64,0.58
+A Sky Full of Stars,Coldplay,Electro-rock,125,0.84,0.86
+Adventure of a Lifetime,Coldplay,Pop-rock,116,0.74,0.80
+Viva la Vida,Coldplay,Baroque-pop,138,0.70,0.68
+Hall of Fame,The Script ft. will.i.am,Pop,80,0.78,0.80
+The Man Who Can't Be Moved,The Script,Pop,75,0.42,0.30
+Breakeven,The Script,Pop,88,0.34,0.22
+Counting Stars,OneRepublic,Pop-rock,122,0.71,0.70
+Apologize,Timbaland ft. OneRepublic,Pop,86,0.58,0.26
+I Lived,OneRepublic,Pop,88,0.74,0.80
+Secrets,OneRepublic,Pop,96,0.44,0.56
+Good Life,OneRepublic,Pop,112,0.80,0.84
+Waiting on the World to Change,John Mayer,Pop,103,0.56,0.64
+Gravity,John Mayer,Blues-rock,70,0.26,0.44
+Slow Dancing in a Burning Room,John Mayer,Blues-rock,74,0.24,0.18
+Edge of Glory,Lady Gaga,Synth-pop,129,0.80,0.84
+Roar,Katy Perry,Pop,180,0.76,0.88
+Firework,Katy Perry,Pop,124,0.75,0.86
+Dark Horse,Katy Perry,Hip-hop,133,0.75,0.60
+Titanium,David Guetta ft. Sia,Dance,126,0.80,0.66
+Chandelier,Sia,Dance-pop,124,0.72,0.42
+Elastic Heart,Sia,Electropop,130,0.60,0.34
+Cheap Thrills,Sia,Pop,152,0.70,0.80
